@@ -1,0 +1,70 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/CardboardBox.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.3837865531264216 0.4926005090801371 0.7810586534270842 1.0849414314051602
+  position -1.476324251199871 -1.666890700056082 1.6067805387389011
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 2 1
+}
+DEF epuck E-puck {
+  hidden position_0_0 -1.14797496843109e-08
+  hidden position_0_1 -1.5258856161991377e-08
+  translation -0.8999999999029762 -0.35000000000000064 -6.505998715024101e-05
+  rotation 0.7188164944267149 -0.6951998614353966 -5.422289672126403e-07 3.39634153868955e-09
+  controller "epuck_uts"
+  supervisor TRUE
+}
+DEF kardus1 CardboardBox {
+  translation 0.081 0.4 0.05
+  size 0.1 0.1 0.1
+}
+DEF kardus2 CardboardBox {
+  translation 0.551 0.12 0.0499989
+  name "cardboard box(5)"
+  size 0.1 0.1 0.1
+}
+DEF kardus3 CardboardBox {
+  translation -0.669 0.32 0.05
+  name "cardboard box(4)"
+  size 0.1 0.1 0.1
+}
+DEF kardus4 CardboardBox {
+  translation 0.081 -0.14 0.05
+  rotation 1 0 0 4.6928012867022945e-06
+  name "cardboard box(6)"
+  size 0.1 0.1 0.1
+}
+DEF kardus5 CardboardBox {
+  translation 0.361 -0.14 0.05
+  name "cardboard box(1)"
+  size 0.1 0.1 0.1
+}
+DEF kardus6 CardboardBox {
+  translation -0.379 -0.14 0.05
+  name "cardboard box(2)"
+  size 0.1 0.1 0.1
+}
+DEF kardus7 CardboardBox {
+  translation -0.379 -0.34 0.05
+  name "cardboard box(3)"
+  size 0.1 0.1 0.1
+}
+DEF GOAL Pose {
+  translation 0.88 -0.4 0
+}
+DEF CHECKPOINT Pose {
+  translation -0.86 -0.36 0
+}
